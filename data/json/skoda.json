@@ -5,12 +5,12 @@
       "name": "Škoda",
       "models": [
         {
-          "name": "SKODA 100 series",
+          "name": "100 series",
           "yearStart": 1969,
           "yearEnd": 1982,
           "generations": [
             {
-              "name": "SKODA 100 series (1970)",
+              "name": "100 series (1970)",
               "yearStart": 1970,
               "yearEnd": 1982,
               "bodyType": null,
@@ -61,7 +61,7 @@
               ]
             },
             {
-              "name": "SKODA 100 series (1969)",
+              "name": "100 series (1969)",
               "yearStart": 1969,
               "yearEnd": 1977,
               "bodyType": null,
@@ -203,12 +203,12 @@
           ]
         },
         {
-          "name": "SKODA Citigo",
+          "name": "Citigo",
           "yearStart": 2011,
           "yearEnd": 2020,
           "generations": [
             {
-              "name": "SKODA Citigo (2019)",
+              "name": "Citigo (2019)",
               "yearStart": 2019,
               "yearEnd": 2020,
               "bodyType": null,
@@ -257,7 +257,7 @@
               ]
             },
             {
-              "name": "SKODA Citigo (2017)",
+              "name": "Citigo (2017)",
               "yearStart": 2017,
               "yearEnd": 2019,
               "bodyType": null,
@@ -505,7 +505,7 @@
               ]
             },
             {
-              "name": "SKODA Citigo (2017)",
+              "name": "Citigo (2017)",
               "yearStart": 2017,
               "yearEnd": 2020,
               "bodyType": null,
@@ -750,7 +750,7 @@
               ]
             },
             {
-              "name": "SKODA Citigo (2012)",
+              "name": "Citigo (2012)",
               "yearStart": 2012,
               "yearEnd": 2017,
               "bodyType": null,
@@ -1046,7 +1046,7 @@
               ]
             },
             {
-              "name": "SKODA Citigo (2011)",
+              "name": "Citigo (2011)",
               "yearStart": 2011,
               "yearEnd": 2017,
               "bodyType": null,
@@ -1344,12 +1344,12 @@
           ]
         },
         {
-          "name": "SKODA Elroq",
+          "name": "Elroq",
           "yearStart": 2024,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Elroq (2024)",
+              "name": "Elroq (2024)",
               "yearStart": 2024,
               "yearEnd": null,
               "bodyType": null,
@@ -1503,12 +1503,12 @@
           ]
         },
         {
-          "name": "SKODA Elroq RS",
+          "name": "Elroq RS",
           "yearStart": 2025,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Elroq RS (2025)",
+              "name": "Elroq RS (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -1564,12 +1564,12 @@
           ]
         },
         {
-          "name": "SKODA Enyaq",
+          "name": "Enyaq",
           "yearStart": 2020,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Enyaq Coupe (2025)",
+              "name": "Enyaq Coupe (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -1712,7 +1712,7 @@
               ]
             },
             {
-              "name": "SKODA Enyaq Coupe (2022)",
+              "name": "Enyaq Coupe (2022)",
               "yearStart": 2022,
               "yearEnd": null,
               "bodyType": null,
@@ -1837,7 +1837,7 @@
               ]
             },
             {
-              "name": "SKODA Enyaq Coupe (2022)",
+              "name": "Enyaq Coupe (2022)",
               "yearStart": 2022,
               "yearEnd": null,
               "bodyType": null,
@@ -1884,7 +1884,7 @@
               ]
             },
             {
-              "name": "SKODA Enyaq (2025)",
+              "name": "Enyaq (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -2027,7 +2027,7 @@
               ]
             },
             {
-              "name": "SKODA Enyaq (2020)",
+              "name": "Enyaq (2020)",
               "yearStart": 2020,
               "yearEnd": null,
               "bodyType": null,
@@ -2216,12 +2216,12 @@
           ]
         },
         {
-          "name": "SKODA Enyaq Coupe RS",
+          "name": "Enyaq Coupe RS",
           "yearStart": 2025,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Enyaq Coupe RS (2025)",
+              "name": "Enyaq Coupe RS (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -2276,12 +2276,12 @@
           ]
         },
         {
-          "name": "SKODA Enyaq RS",
+          "name": "Enyaq RS",
           "yearStart": 2025,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Enyaq RS (2025)",
+              "name": "Enyaq RS (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -2337,12 +2337,12 @@
           ]
         },
         {
-          "name": "SKODA Epiq",
+          "name": "Epiq",
           "yearStart": 2026,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Epiq (2026)",
+              "name": "Epiq (2026)",
               "yearStart": 2026,
               "yearEnd": null,
               "bodyType": null,
@@ -2495,12 +2495,12 @@
           ]
         },
         {
-          "name": "SKODA Fabia",
+          "name": "Fabia",
           "yearStart": 2000,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Fabia (2021)",
+              "name": "Fabia (2021)",
               "yearStart": 2021,
               "yearEnd": null,
               "bodyType": null,
@@ -2765,7 +2765,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia (2018)",
+              "name": "Fabia (2018)",
               "yearStart": 2018,
               "yearEnd": 2021,
               "bodyType": null,
@@ -3013,7 +3013,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia (2014)",
+              "name": "Fabia (2014)",
               "yearStart": 2014,
               "yearEnd": 2018,
               "bodyType": null,
@@ -3405,7 +3405,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia (2007)",
+              "name": "Fabia (2007)",
               "yearStart": 2007,
               "yearEnd": 2014,
               "bodyType": null,
@@ -4037,7 +4037,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia (2000)",
+              "name": "Fabia (2000)",
               "yearStart": 2000,
               "yearEnd": 2007,
               "bodyType": null,
@@ -4556,7 +4556,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia Sedan (2001)",
+              "name": "Fabia Sedan (2001)",
               "yearStart": 2001,
               "yearEnd": 2006,
               "bodyType": null,
@@ -4894,12 +4894,12 @@
           ]
         },
         {
-          "name": "SKODA Fabia Combi",
+          "name": "Fabia Combi",
           "yearStart": 2000,
           "yearEnd": 2021,
           "generations": [
             {
-              "name": "SKODA Fabia Combi (2018)",
+              "name": "Fabia Combi (2018)",
               "yearStart": 2018,
               "yearEnd": 2021,
               "bodyType": null,
@@ -5095,7 +5095,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia Combi (2014)",
+              "name": "Fabia Combi (2014)",
               "yearStart": 2014,
               "yearEnd": 2018,
               "bodyType": null,
@@ -5487,7 +5487,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia Combi (2008)",
+              "name": "Fabia Combi (2008)",
               "yearStart": 2008,
               "yearEnd": 2014,
               "bodyType": null,
@@ -6119,7 +6119,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia Combi (2000)",
+              "name": "Fabia Combi (2000)",
               "yearStart": 2000,
               "yearEnd": 2007,
               "bodyType": null,
@@ -6560,12 +6560,12 @@
           ]
         },
         {
-          "name": "SKODA Fabia Combi RS",
+          "name": "Fabia Combi RS",
           "yearStart": 2010,
           "yearEnd": 2014,
           "generations": [
             {
-              "name": "SKODA Fabia Combi RS (2010)",
+              "name": "Fabia Combi RS (2010)",
               "yearStart": 2010,
               "yearEnd": 2014,
               "bodyType": null,
@@ -6622,12 +6622,12 @@
           ]
         },
         {
-          "name": "SKODA Fabia RS",
+          "name": "Fabia RS",
           "yearStart": 2003,
           "yearEnd": 2014,
           "generations": [
             {
-              "name": "SKODA Fabia RS (2010)",
+              "name": "Fabia RS (2010)",
               "yearStart": 2010,
               "yearEnd": 2014,
               "bodyType": null,
@@ -6682,7 +6682,7 @@
               ]
             },
             {
-              "name": "SKODA Fabia RS (2003)",
+              "name": "Fabia RS (2003)",
               "yearStart": 2003,
               "yearEnd": 2007,
               "bodyType": null,
@@ -6738,12 +6738,12 @@
           ]
         },
         {
-          "name": "SKODA Favorit",
+          "name": "Favorit",
           "yearStart": 1989,
           "yearEnd": 1995,
           "generations": [
             {
-              "name": "SKODA Favorit (1989)",
+              "name": "Favorit (1989)",
               "yearStart": 1989,
               "yearEnd": 1995,
               "bodyType": null,
@@ -6889,7 +6889,7 @@
               ]
             },
             {
-              "name": "SKODA Favorit Estate (1991)",
+              "name": "Favorit Estate (1991)",
               "yearStart": 1991,
               "yearEnd": 1994,
               "bodyType": null,
@@ -6945,12 +6945,12 @@
           ]
         },
         {
-          "name": "SKODA Felicia",
+          "name": "Felicia",
           "yearStart": 1995,
           "yearEnd": 2001,
           "generations": [
             {
-              "name": "SKODA Felicia (1995)",
+              "name": "Felicia (1995)",
               "yearStart": 1995,
               "yearEnd": 2001,
               "bodyType": null,
@@ -7142,12 +7142,12 @@
           ]
         },
         {
-          "name": "SKODA Felicia Combi",
+          "name": "Felicia Combi",
           "yearStart": 1995,
           "yearEnd": 2001,
           "generations": [
             {
-              "name": "SKODA Felicia Combi (1995)",
+              "name": "Felicia Combi (1995)",
               "yearStart": 1995,
               "yearEnd": 2001,
               "bodyType": null,
@@ -7339,12 +7339,12 @@
           ]
         },
         {
-          "name": "SKODA Kamiq",
+          "name": "Kamiq",
           "yearStart": 2018,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Kamiq (2023)",
+              "name": "Kamiq (2023)",
               "yearStart": 2023,
               "yearEnd": null,
               "bodyType": null,
@@ -7468,7 +7468,7 @@
               ]
             },
             {
-              "name": "SKODA Kamiq (2019)",
+              "name": "Kamiq (2019)",
               "yearStart": 2019,
               "yearEnd": 2023,
               "bodyType": null,
@@ -7741,7 +7741,7 @@
               ]
             },
             {
-              "name": "SKODA Kamiq (2018)",
+              "name": "Kamiq (2018)",
               "yearStart": 2018,
               "yearEnd": 2023,
               "bodyType": null,
@@ -7788,12 +7788,12 @@
           ]
         },
         {
-          "name": "SKODA Karoq",
+          "name": "Karoq",
           "yearStart": 2017,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Karoq (2021)",
+              "name": "Karoq (2021)",
               "yearStart": 2021,
               "yearEnd": null,
               "bodyType": null,
@@ -8096,7 +8096,7 @@
               ]
             },
             {
-              "name": "SKODA Karoq (2017)",
+              "name": "Karoq (2017)",
               "yearStart": 2017,
               "yearEnd": 2021,
               "bodyType": null,
@@ -8660,12 +8660,12 @@
           ]
         },
         {
-          "name": "SKODA Kodiaq",
+          "name": "Kodiaq",
           "yearStart": 2016,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Kodiaq (2023)",
+              "name": "Kodiaq (2023)",
               "yearStart": 2023,
               "yearEnd": null,
               "bodyType": null,
@@ -9098,7 +9098,7 @@
               ]
             },
             {
-              "name": "SKODA Kodiaq (2021)",
+              "name": "Kodiaq (2021)",
               "yearStart": 2021,
               "yearEnd": 2023,
               "bodyType": null,
@@ -9338,7 +9338,7 @@
               ]
             },
             {
-              "name": "SKODA Kodiaq (2018)",
+              "name": "Kodiaq (2018)",
               "yearStart": 2018,
               "yearEnd": 2024,
               "bodyType": null,
@@ -9394,7 +9394,7 @@
               ]
             },
             {
-              "name": "SKODA Kodiaq (2016)",
+              "name": "Kodiaq (2016)",
               "yearStart": 2016,
               "yearEnd": 2021,
               "bodyType": null,
@@ -9967,12 +9967,12 @@
           ]
         },
         {
-          "name": "SKODA Kodiaq RS",
+          "name": "Kodiaq RS",
           "yearStart": 2018,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Kodiaq RS (2025)",
+              "name": "Kodiaq RS (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -10026,7 +10026,7 @@
               ]
             },
             {
-              "name": "SKODA Kodiaq RS (2018)",
+              "name": "Kodiaq RS (2018)",
               "yearStart": 2018,
               "yearEnd": 2021,
               "bodyType": null,
@@ -10085,12 +10085,12 @@
           ]
         },
         {
-          "name": "SKODA Kushaq",
+          "name": "Kushaq",
           "yearStart": 2021,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Kushaq (2026)",
+              "name": "Kushaq (2026)",
               "yearStart": 2026,
               "yearEnd": null,
               "bodyType": null,
@@ -10194,7 +10194,7 @@
               ]
             },
             {
-              "name": "SKODA Kushaq (2021)",
+              "name": "Kushaq (2021)",
               "yearStart": 2021,
               "yearEnd": 2026,
               "bodyType": null,
@@ -10303,12 +10303,12 @@
           ]
         },
         {
-          "name": "SKODA Kylaq",
+          "name": "Kylaq",
           "yearStart": 2024,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Kylaq (2024)",
+              "name": "Kylaq (2024)",
               "yearStart": 2024,
               "yearEnd": null,
               "bodyType": null,
@@ -10360,12 +10360,12 @@
           ]
         },
         {
-          "name": "SKODA Octavia",
+          "name": "Octavia",
           "yearStart": 1997,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Octavia (2024)",
+              "name": "Octavia (2024)",
               "yearStart": 2024,
               "yearEnd": null,
               "bodyType": null,
@@ -10535,7 +10535,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia (2019)",
+              "name": "Octavia (2019)",
               "yearStart": 2019,
               "yearEnd": 2024,
               "bodyType": null,
@@ -11109,7 +11109,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia (2017)",
+              "name": "Octavia (2017)",
               "yearStart": 2017,
               "yearEnd": 2019,
               "bodyType": null,
@@ -11493,7 +11493,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia (2013)",
+              "name": "Octavia (2013)",
               "yearStart": 2013,
               "yearEnd": 2017,
               "bodyType": null,
@@ -12363,7 +12363,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia (2008)",
+              "name": "Octavia (2008)",
               "yearStart": 2008,
               "yearEnd": 2012,
               "bodyType": null,
@@ -13106,7 +13106,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia (2004)",
+              "name": "Octavia (2004)",
               "yearStart": 2004,
               "yearEnd": 2008,
               "bodyType": null,
@@ -13449,7 +13449,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia (1997)",
+              "name": "Octavia (1997)",
               "yearStart": 1997,
               "yearEnd": 2004,
               "bodyType": null,
@@ -13788,12 +13788,12 @@
           ]
         },
         {
-          "name": "SKODA Octavia Combi",
+          "name": "Octavia Combi",
           "yearStart": 1997,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Octavia Combi (2024)",
+              "name": "Octavia Combi (2024)",
               "yearStart": 2024,
               "yearEnd": null,
               "bodyType": null,
@@ -13963,7 +13963,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi (2019)",
+              "name": "Octavia Combi (2019)",
               "yearStart": 2019,
               "yearEnd": 2024,
               "bodyType": null,
@@ -14525,7 +14525,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi (2017)",
+              "name": "Octavia Combi (2017)",
               "yearStart": 2017,
               "yearEnd": 2019,
               "bodyType": null,
@@ -14861,7 +14861,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi (2013)",
+              "name": "Octavia Combi (2013)",
               "yearStart": 2013,
               "yearEnd": 2017,
               "bodyType": null,
@@ -15253,7 +15253,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi (2008)",
+              "name": "Octavia Combi (2008)",
               "yearStart": 2008,
               "yearEnd": 2013,
               "bodyType": null,
@@ -15821,7 +15821,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi (2004)",
+              "name": "Octavia Combi (2004)",
               "yearStart": 2004,
               "yearEnd": 2008,
               "bodyType": null,
@@ -16111,7 +16111,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi (1997)",
+              "name": "Octavia Combi (1997)",
               "yearStart": 1997,
               "yearEnd": 2004,
               "bodyType": null,
@@ -16504,12 +16504,12 @@
           ]
         },
         {
-          "name": "SKODA Octavia Combi 4x4",
+          "name": "Octavia Combi 4x4",
           "yearStart": 2009,
           "yearEnd": 2020,
           "generations": [
             {
-              "name": "SKODA Octavia Combi 4x4 (2017)",
+              "name": "Octavia Combi 4x4 (2017)",
               "yearStart": 2017,
               "yearEnd": 2020,
               "bodyType": null,
@@ -16563,7 +16563,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi 4x4 (2013)",
+              "name": "Octavia Combi 4x4 (2013)",
               "yearStart": 2013,
               "yearEnd": 2017,
               "bodyType": null,
@@ -16997,7 +16997,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi 4x4 (2009)",
+              "name": "Octavia Combi 4x4 (2009)",
               "yearStart": 2009,
               "yearEnd": 2013,
               "bodyType": null,
@@ -17144,12 +17144,12 @@
           ]
         },
         {
-          "name": "SKODA Octavia Combi RS",
+          "name": "Octavia Combi RS",
           "yearStart": 2002,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Octavia Combi RS (2025)",
+              "name": "Octavia Combi RS (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -17203,7 +17203,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi RS (2019)",
+              "name": "Octavia Combi RS (2019)",
               "yearStart": 2019,
               "yearEnd": 2025,
               "bodyType": null,
@@ -17343,7 +17343,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi RS (2017)",
+              "name": "Octavia Combi RS (2017)",
               "yearStart": 2017,
               "yearEnd": 2019,
               "bodyType": null,
@@ -17591,7 +17591,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi RS (2014)",
+              "name": "Octavia Combi RS (2014)",
               "yearStart": 2014,
               "yearEnd": 2017,
               "bodyType": null,
@@ -17881,7 +17881,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi RS (2005)",
+              "name": "Octavia Combi RS (2005)",
               "yearStart": 2005,
               "yearEnd": 2008,
               "bodyType": null,
@@ -18081,7 +18081,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Combi RS (2002)",
+              "name": "Octavia Combi RS (2002)",
               "yearStart": 2002,
               "yearEnd": 2004,
               "bodyType": null,
@@ -18189,12 +18189,12 @@
           ]
         },
         {
-          "name": "SKODA Octavia RS",
+          "name": "Octavia RS",
           "yearStart": 2001,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Octavia RS (2025)",
+              "name": "Octavia RS (2025)",
               "yearStart": 2025,
               "yearEnd": null,
               "bodyType": null,
@@ -18248,7 +18248,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia RS (2019)",
+              "name": "Octavia RS (2019)",
               "yearStart": 2019,
               "yearEnd": 2025,
               "bodyType": null,
@@ -18424,7 +18424,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia RS (2016)",
+              "name": "Octavia RS (2016)",
               "yearStart": 2016,
               "yearEnd": 2019,
               "bodyType": null,
@@ -18666,7 +18666,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia RS (2014)",
+              "name": "Octavia RS (2014)",
               "yearStart": 2014,
               "yearEnd": 2016,
               "bodyType": null,
@@ -18962,7 +18962,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia RS (2005)",
+              "name": "Octavia RS (2005)",
               "yearStart": 2005,
               "yearEnd": 2008,
               "bodyType": null,
@@ -19162,7 +19162,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia RS (2001)",
+              "name": "Octavia RS (2001)",
               "yearStart": 2001,
               "yearEnd": 2004,
               "bodyType": null,
@@ -19216,12 +19216,12 @@
           ]
         },
         {
-          "name": "SKODA Octavia Scout",
+          "name": "Octavia Scout",
           "yearStart": 2006,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Octavia Scout (2020)",
+              "name": "Octavia Scout (2020)",
               "yearStart": 2020,
               "yearEnd": null,
               "bodyType": null,
@@ -19422,7 +19422,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Scout (2017)",
+              "name": "Octavia Scout (2017)",
               "yearStart": 2017,
               "yearEnd": 2020,
               "bodyType": null,
@@ -19618,7 +19618,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Scout (2014)",
+              "name": "Octavia Scout (2014)",
               "yearStart": 2014,
               "yearEnd": 2017,
               "bodyType": null,
@@ -19818,7 +19818,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Scout (2009)",
+              "name": "Octavia Scout (2009)",
               "yearStart": 2009,
               "yearEnd": 2013,
               "bodyType": null,
@@ -19967,7 +19967,7 @@
               ]
             },
             {
-              "name": "SKODA Octavia Scout (2006)",
+              "name": "Octavia Scout (2006)",
               "yearStart": 2006,
               "yearEnd": 2008,
               "bodyType": null,
@@ -20073,12 +20073,12 @@
           ]
         },
         {
-          "name": "SKODA Peaq",
+          "name": "Peaq",
           "yearStart": 2026,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Peaq (2026)",
+              "name": "Peaq (2026)",
               "yearStart": 2026,
               "yearEnd": null,
               "bodyType": null,
@@ -20180,12 +20180,12 @@
           ]
         },
         {
-          "name": "SKODA Rapid",
+          "name": "Rapid",
           "yearStart": 2011,
           "yearEnd": 2021,
           "generations": [
             {
-              "name": "SKODA Rapid (2012)",
+              "name": "Rapid (2012)",
               "yearStart": 2012,
               "yearEnd": 2017,
               "bodyType": null,
@@ -20706,7 +20706,7 @@
               ]
             },
             {
-              "name": "SKODA Rapid (2011)",
+              "name": "Rapid (2011)",
               "yearStart": 2011,
               "yearEnd": 2021,
               "bodyType": null,
@@ -20839,12 +20839,12 @@
           ]
         },
         {
-          "name": "SKODA Rapid Spaceback",
+          "name": "Rapid Spaceback",
           "yearStart": 2013,
           "yearEnd": 2019,
           "generations": [
             {
-              "name": "SKODA Rapid Spaceback (2013)",
+              "name": "Rapid Spaceback (2013)",
               "yearStart": 2013,
               "yearEnd": 2019,
               "bodyType": null,
@@ -21190,12 +21190,12 @@
           ]
         },
         {
-          "name": "SKODA Roomster",
+          "name": "Roomster",
           "yearStart": 2006,
           "yearEnd": 2015,
           "generations": [
             {
-              "name": "SKODA Roomster (2010)",
+              "name": "Roomster (2010)",
               "yearStart": 2010,
               "yearEnd": 2015,
               "bodyType": null,
@@ -21518,7 +21518,7 @@
               ]
             },
             {
-              "name": "SKODA Roomster (2006)",
+              "name": "Roomster (2006)",
               "yearStart": 2006,
               "yearEnd": 2010,
               "bodyType": null,
@@ -22103,12 +22103,12 @@
           ]
         },
         {
-          "name": "SKODA Scala",
+          "name": "Scala",
           "yearStart": 2018,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Scala (2023)",
+              "name": "Scala (2023)",
               "yearStart": 2023,
               "yearEnd": null,
               "bodyType": null,
@@ -22232,7 +22232,7 @@
               ]
             },
             {
-              "name": "SKODA Scala (2018)",
+              "name": "Scala (2018)",
               "yearStart": 2018,
               "yearEnd": 2023,
               "bodyType": null,
@@ -22577,12 +22577,12 @@
           ]
         },
         {
-          "name": "SKODA Slavia",
+          "name": "Slavia",
           "yearStart": 2021,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Slavia (2026)",
+              "name": "Slavia (2026)",
               "yearStart": 2026,
               "yearEnd": null,
               "bodyType": null,
@@ -22646,7 +22646,7 @@
               ]
             },
             {
-              "name": "SKODA Slavia (2021)",
+              "name": "Slavia (2021)",
               "yearStart": 2021,
               "yearEnd": 2026,
               "bodyType": null,
@@ -22764,12 +22764,12 @@
           ]
         },
         {
-          "name": "SKODA Superb",
+          "name": "Superb",
           "yearStart": 2002,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Superb (2023)",
+              "name": "Superb (2023)",
               "yearStart": 2023,
               "yearEnd": null,
               "bodyType": null,
@@ -23072,7 +23072,7 @@
               ]
             },
             {
-              "name": "SKODA Superb (2019)",
+              "name": "Superb (2019)",
               "yearStart": 2019,
               "yearEnd": 2023,
               "bodyType": null,
@@ -23565,7 +23565,7 @@
               ]
             },
             {
-              "name": "SKODA Superb (2015)",
+              "name": "Superb (2015)",
               "yearStart": 2015,
               "yearEnd": 2019,
               "bodyType": null,
@@ -24280,7 +24280,7 @@
               ]
             },
             {
-              "name": "SKODA Superb (2013)",
+              "name": "Superb (2013)",
               "yearStart": 2013,
               "yearEnd": 2015,
               "bodyType": null,
@@ -24960,7 +24960,7 @@
               ]
             },
             {
-              "name": "SKODA Superb (2008)",
+              "name": "Superb (2008)",
               "yearStart": 2008,
               "yearEnd": 2013,
               "bodyType": null,
@@ -25639,7 +25639,7 @@
               ]
             },
             {
-              "name": "SKODA Superb (2006)",
+              "name": "Superb (2006)",
               "yearStart": 2006,
               "yearEnd": 2008,
               "bodyType": null,
@@ -26079,7 +26079,7 @@
               ]
             },
             {
-              "name": "SKODA Superb (2002)",
+              "name": "Superb (2002)",
               "yearStart": 2002,
               "yearEnd": 2006,
               "bodyType": null,
@@ -26761,12 +26761,12 @@
           ]
         },
         {
-          "name": "SKODA Superb Combi / Scout",
+          "name": "Superb Combi / Scout",
           "yearStart": 2009,
           "yearEnd": null,
           "generations": [
             {
-              "name": "SKODA Superb Combi / Scout (2023)",
+              "name": "Superb Combi / Scout (2023)",
               "yearStart": 2023,
               "yearEnd": null,
               "bodyType": null,
@@ -27075,7 +27075,7 @@
               ]
             },
             {
-              "name": "SKODA Superb Combi / Scout (2019)",
+              "name": "Superb Combi / Scout (2019)",
               "yearStart": 2019,
               "yearEnd": 2023,
               "bodyType": null,
@@ -27225,7 +27225,7 @@
               ]
             },
             {
-              "name": "SKODA Superb Combi / Scout (2015)",
+              "name": "Superb Combi / Scout (2015)",
               "yearStart": 2015,
               "yearEnd": 2019,
               "bodyType": null,
@@ -28001,7 +28001,7 @@
               ]
             },
             {
-              "name": "SKODA Superb Combi / Scout (2013)",
+              "name": "Superb Combi / Scout (2013)",
               "yearStart": 2013,
               "yearEnd": 2015,
               "bodyType": null,
@@ -28695,7 +28695,7 @@
               ]
             },
             {
-              "name": "SKODA Superb Combi / Scout (2009)",
+              "name": "Superb Combi / Scout (2009)",
               "yearStart": 2009,
               "yearEnd": 2013,
               "bodyType": null,
@@ -29425,12 +29425,12 @@
           ]
         },
         {
-          "name": "SKODA Yeti",
+          "name": "Yeti",
           "yearStart": 2009,
           "yearEnd": 2017,
           "generations": [
             {
-              "name": "SKODA Yeti (2013)",
+              "name": "Yeti (2013)",
               "yearStart": 2013,
               "yearEnd": 2017,
               "bodyType": null,
@@ -30579,7 +30579,7 @@
               ]
             },
             {
-              "name": "SKODA Yeti (2009)",
+              "name": "Yeti (2009)",
               "yearStart": 2009,
               "yearEnd": 2013,
               "bodyType": null,

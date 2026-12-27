@@ -328331,12 +328331,12 @@
         "name": "Citroën",
         "models": [
           {
-            "name": "CITROEN 2CV",
+            "name": "2CV",
             "yearStart": 1949,
             "yearEnd": 1990,
             "generations": [
               {
-                "name": "CITROEN 2CV (1949)",
+                "name": "2CV (1949)",
                 "yearStart": 1949,
                 "yearEnd": 1990,
                 "bodyType": null,
@@ -328520,12 +328520,12 @@
             ]
           },
           {
-            "name": "CITROEN AMI",
+            "name": "AMI",
             "yearStart": 2020,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN AMI (2020)",
+                "name": "AMI (2020)",
                 "yearStart": 2020,
                 "yearEnd": null,
                 "bodyType": null,
@@ -328570,12 +328570,12 @@
             ]
           },
           {
-            "name": "CITROEN AX",
+            "name": "AX",
             "yearStart": 1986,
             "yearEnd": 1998,
             "generations": [
               {
-                "name": "CITROEN AX 3 Doors (1991)",
+                "name": "AX 3 Doors (1991)",
                 "yearStart": 1991,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -328809,7 +328809,7 @@
                 ]
               },
               {
-                "name": "CITROEN AX 3 Doors (1986)",
+                "name": "AX 3 Doors (1986)",
                 "yearStart": 1986,
                 "yearEnd": 1991,
                 "bodyType": null,
@@ -329220,7 +329220,7 @@
                 ]
               },
               {
-                "name": "CITROEN AX 5 Doors (1991)",
+                "name": "AX 5 Doors (1991)",
                 "yearStart": 1991,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -329412,7 +329412,7 @@
                 ]
               },
               {
-                "name": "CITROEN AX 5 Doors (1988)",
+                "name": "AX 5 Doors (1988)",
                 "yearStart": 1988,
                 "yearEnd": 1991,
                 "bodyType": null,
@@ -329696,12 +329696,12 @@
             ]
           },
           {
-            "name": "CITROEN Axel",
+            "name": "Axel",
             "yearStart": 1985,
             "yearEnd": 1989,
             "generations": [
               {
-                "name": "CITROEN Axel (1985)",
+                "name": "Axel (1985)",
                 "yearStart": 1985,
                 "yearEnd": 1989,
                 "bodyType": null,
@@ -329803,12 +329803,12 @@
             ]
           },
           {
-            "name": "CITROEN Berlingo",
+            "name": "Berlingo",
             "yearStart": 1996,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN Berlingo (2023)",
+                "name": "Berlingo (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -330096,7 +330096,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (2018)",
+                "name": "Berlingo (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -330341,7 +330341,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (2015)",
+                "name": "Berlingo (2015)",
                 "yearStart": 2015,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -330678,7 +330678,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (2012)",
+                "name": "Berlingo (2012)",
                 "yearStart": 2012,
                 "yearEnd": 2015,
                 "bodyType": null,
@@ -330974,7 +330974,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (2008)",
+                "name": "Berlingo (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -331423,7 +331423,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (2006)",
+                "name": "Berlingo (2006)",
                 "yearStart": 2006,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -331525,7 +331525,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (2002)",
+                "name": "Berlingo (2002)",
                 "yearStart": 2002,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -331868,7 +331868,7 @@
                 ]
               },
               {
-                "name": "CITROEN Berlingo (1996)",
+                "name": "Berlingo (1996)",
                 "yearStart": 1996,
                 "yearEnd": 2002,
                 "bodyType": null,
@@ -332161,12 +332161,12 @@
             ]
           },
           {
-            "name": "CITROEN BX",
+            "name": "BX",
             "yearStart": 1983,
             "yearEnd": 1993,
             "generations": [
               {
-                "name": "CITROEN BX (1989)",
+                "name": "BX (1989)",
                 "yearStart": 1989,
                 "yearEnd": 1993,
                 "bodyType": null,
@@ -332442,7 +332442,7 @@
                 ]
               },
               {
-                "name": "CITROEN BX (1986)",
+                "name": "BX (1986)",
                 "yearStart": 1986,
                 "yearEnd": 1989,
                 "bodyType": null,
@@ -333297,7 +333297,7 @@
                 ]
               },
               {
-                "name": "CITROEN BX (1983)",
+                "name": "BX (1983)",
                 "yearStart": 1983,
                 "yearEnd": 1986,
                 "bodyType": null,
@@ -333667,12 +333667,12 @@
             ]
           },
           {
-            "name": "CITROEN BX Break",
+            "name": "BX Break",
             "yearStart": 1985,
             "yearEnd": 1994,
             "generations": [
               {
-                "name": "CITROEN BX Break (1989)",
+                "name": "BX Break (1989)",
                 "yearStart": 1989,
                 "yearEnd": 1994,
                 "bodyType": null,
@@ -334042,7 +334042,7 @@
                 ]
               },
               {
-                "name": "CITROEN BX Break (1985)",
+                "name": "BX Break (1985)",
                 "yearStart": 1985,
                 "yearEnd": 1989,
                 "bodyType": null,
@@ -334374,12 +334374,12 @@
             ]
           },
           {
-            "name": "CITROEN C-Crosser",
+            "name": "C-Crosser",
             "yearStart": 2007,
             "yearEnd": 2012,
             "generations": [
               {
-                "name": "CITROEN C-Crosser (2007)",
+                "name": "C-Crosser (2007)",
                 "yearStart": 2007,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -334581,12 +334581,12 @@
             ]
           },
           {
-            "name": "CITROEN C-Elysee",
+            "name": "C-Elysee",
             "yearStart": 2013,
             "yearEnd": 2016,
             "generations": [
               {
-                "name": "CITROEN C-Elysee (2013)",
+                "name": "C-Elysee (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2016,
                 "bodyType": null,
@@ -334829,12 +334829,12 @@
             ]
           },
           {
-            "name": "CITROEN C-Zero",
+            "name": "C-Zero",
             "yearStart": 2010,
             "yearEnd": 2020,
             "generations": [
               {
-                "name": "CITROEN C-Zero (2010)",
+                "name": "C-Zero (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2020,
                 "bodyType": null,
@@ -334887,12 +334887,12 @@
             ]
           },
           {
-            "name": "CITROEN C1",
+            "name": "C1",
             "yearStart": 2005,
             "yearEnd": 2022,
             "generations": [
               {
-                "name": "CITROEN C1 3 Doors (2014)",
+                "name": "C1 3 Doors (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2022,
                 "bodyType": null,
@@ -335041,7 +335041,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 3 Doors (2012)",
+                "name": "C1 3 Doors (2012)",
                 "yearStart": 2012,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -335145,7 +335145,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 3 Doors (2009)",
+                "name": "C1 3 Doors (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -335300,7 +335300,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 3 Doors (2005)",
+                "name": "C1 3 Doors (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2009,
                 "bodyType": null,
@@ -335452,7 +335452,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 5 Doors (2014)",
+                "name": "C1 5 Doors (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2022,
                 "bodyType": null,
@@ -335647,7 +335647,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 5 Doors (2012)",
+                "name": "C1 5 Doors (2012)",
                 "yearStart": 2012,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -335751,7 +335751,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 5 Doors (2009)",
+                "name": "C1 5 Doors (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -335903,7 +335903,7 @@
                 ]
               },
               {
-                "name": "CITROEN C1 5 Doors (2005)",
+                "name": "C1 5 Doors (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2009,
                 "bodyType": null,
@@ -336057,12 +336057,12 @@
             ]
           },
           {
-            "name": "CITROEN C2",
+            "name": "C2",
             "yearStart": 2003,
             "yearEnd": 2010,
             "generations": [
               {
-                "name": "CITROEN C2 (2008)",
+                "name": "C2 (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -336413,7 +336413,7 @@
                 ]
               },
               {
-                "name": "CITROEN C2 (2003)",
+                "name": "C2 (2003)",
                 "yearStart": 2003,
                 "yearEnd": 2009,
                 "bodyType": null,
@@ -336660,7 +336660,7 @@
                 ]
               },
               {
-                "name": "CITROEN C2 (2003)",
+                "name": "C2 (2003)",
                 "yearStart": 2003,
                 "yearEnd": 2009,
                 "bodyType": null,
@@ -336763,12 +336763,12 @@
             ]
           },
           {
-            "name": "CITROEN C3",
+            "name": "C3",
             "yearStart": 2002,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN C3 (2023)",
+                "name": "C3 (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -336821,7 +336821,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2019)",
+                "name": "C3 (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -337041,7 +337041,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2016)",
+                "name": "C3 (2016)",
                 "yearStart": 2016,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -337378,7 +337378,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2013)",
+                "name": "C3 (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2016,
                 "bodyType": null,
@@ -337914,7 +337914,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2009)",
+                "name": "C3 (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -338459,7 +338459,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2005)",
+                "name": "C3 (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2009,
                 "bodyType": null,
@@ -338946,7 +338946,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2005)",
+                "name": "C3 (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2009,
                 "bodyType": null,
@@ -339187,7 +339187,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 (2002)",
+                "name": "C3 (2002)",
                 "yearStart": 2002,
                 "yearEnd": 2005,
                 "bodyType": null,
@@ -339580,12 +339580,12 @@
             ]
           },
           {
-            "name": "CITROEN C3 Aircross",
+            "name": "C3 Aircross",
             "yearStart": 2017,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN C3 Aircross (2024)",
+                "name": "C3 Aircross (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -339865,7 +339865,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 Aircross (2021)",
+                "name": "C3 Aircross (2021)",
                 "yearStart": 2021,
                 "yearEnd": 2024,
                 "bodyType": null,
@@ -339995,7 +339995,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 Aircross (2017)",
+                "name": "C3 Aircross (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -340275,12 +340275,12 @@
             ]
           },
           {
-            "name": "CITROEN C3 Picasso",
+            "name": "C3 Picasso",
             "yearStart": 2008,
             "yearEnd": 2017,
             "generations": [
               {
-                "name": "CITROEN C3 Picasso (2013)",
+                "name": "C3 Picasso (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -340576,7 +340576,7 @@
                 ]
               },
               {
-                "name": "CITROEN C3 Picasso (2008)",
+                "name": "C3 Picasso (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -340876,12 +340876,12 @@
             ]
           },
           {
-            "name": "CITROEN C3 Pluriel",
+            "name": "C3 Pluriel",
             "yearStart": 2003,
             "yearEnd": 2010,
             "generations": [
               {
-                "name": "CITROEN C3 Pluriel (2003)",
+                "name": "C3 Pluriel (2003)",
                 "yearStart": 2003,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -341034,12 +341034,12 @@
             ]
           },
           {
-            "name": "CITROEN C4",
+            "name": "C4",
             "yearStart": 2004,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN C4 (2024)",
+                "name": "C4 (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -341305,7 +341305,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 (2024)",
+                "name": "C4 (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -341564,7 +341564,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 (2022)",
+                "name": "C4 (2022)",
                 "yearStart": 2022,
                 "yearEnd": 2024,
                 "bodyType": null,
@@ -341659,7 +341659,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 (2020)",
+                "name": "C4 (2020)",
                 "yearStart": 2020,
                 "yearEnd": 2024,
                 "bodyType": null,
@@ -341913,7 +341913,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Coupe (2008)",
+                "name": "C4 Coupe (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -342351,7 +342351,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Coupe (2004)",
+                "name": "C4 Coupe (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -342778,7 +342778,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Hatchback (2010)",
+                "name": "C4 Hatchback (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -343129,7 +343129,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Hatchback (2008)",
+                "name": "C4 Hatchback (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -343616,7 +343616,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Hatchback (2004)",
+                "name": "C4 Hatchback (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -344100,7 +344100,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Sedan (2007)",
+                "name": "C4 Sedan (2007)",
                 "yearStart": 2007,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -344254,12 +344254,12 @@
             ]
           },
           {
-            "name": "CITROEN C4 Aircross",
+            "name": "C4 Aircross",
             "yearStart": 2012,
             "yearEnd": 2017,
             "generations": [
               {
-                "name": "CITROEN C4 Aircross (2012)",
+                "name": "C4 Aircross (2012)",
                 "yearStart": 2012,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -344509,12 +344509,12 @@
             ]
           },
           {
-            "name": "CITROEN C4 Cactus",
+            "name": "C4 Cactus",
             "yearStart": 2014,
             "yearEnd": 2020,
             "generations": [
               {
-                "name": "CITROEN C4 Cactus (2018)",
+                "name": "C4 Cactus (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2020,
                 "bodyType": null,
@@ -344752,7 +344752,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Cactus (2014)",
+                "name": "C4 Cactus (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -345050,12 +345050,12 @@
             ]
           },
           {
-            "name": "CITROEN C4 Picasso",
+            "name": "C4 Picasso",
             "yearStart": 2007,
             "yearEnd": 2018,
             "generations": [
               {
-                "name": "CITROEN C4 Picasso (2016)",
+                "name": "C4 Picasso (2016)",
                 "yearStart": 2016,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -345486,7 +345486,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Picasso (2013)",
+                "name": "C4 Picasso (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2016,
                 "bodyType": null,
@@ -346070,7 +346070,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Picasso (2010)",
+                "name": "C4 Picasso (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -346414,7 +346414,7 @@
                 ]
               },
               {
-                "name": "CITROEN C4 Picasso (2007)",
+                "name": "C4 Picasso (2007)",
                 "yearStart": 2007,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -346807,12 +346807,12 @@
             ]
           },
           {
-            "name": "CITROEN C5",
+            "name": "C5",
             "yearStart": 2001,
             "yearEnd": 2019,
             "generations": [
               {
-                "name": "CITROEN C5 Estate (2010)",
+                "name": "C5 Estate (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -347348,7 +347348,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Estate (2008)",
+                "name": "C5 Estate (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -348028,7 +348028,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Estate (2004)",
+                "name": "C5 Estate (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -348467,7 +348467,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Estate (2001)",
+                "name": "C5 Estate (2001)",
                 "yearStart": 2001,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -348999,7 +348999,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Liftback (2004)",
+                "name": "C5 Liftback (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -349583,7 +349583,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Liftback (2001)",
+                "name": "C5 Liftback (2001)",
                 "yearStart": 2001,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -350161,7 +350161,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Sedan (2010)",
+                "name": "C5 Sedan (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -350696,7 +350696,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Sedan (2008)",
+                "name": "C5 Sedan (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2011,
                 "bodyType": null,
@@ -351473,12 +351473,12 @@
             ]
           },
           {
-            "name": "CITROEN C5 Aircross",
+            "name": "C5 Aircross",
             "yearStart": 2018,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN C5 Aircross (2025)",
+                "name": "C5 Aircross (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -351621,7 +351621,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Aircross (2022)",
+                "name": "C5 Aircross (2022)",
                 "yearStart": 2022,
                 "yearEnd": 2025,
                 "bodyType": null,
@@ -351994,7 +351994,7 @@
                 ]
               },
               {
-                "name": "CITROEN C5 Aircross (2018)",
+                "name": "C5 Aircross (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -352365,12 +352365,12 @@
             ]
           },
           {
-            "name": "CITROEN C5 Crosstourer",
+            "name": "C5 Crosstourer",
             "yearStart": 2014,
             "yearEnd": 2019,
             "generations": [
               {
-                "name": "CITROEN C5 Crosstourer (2014)",
+                "name": "C5 Crosstourer (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -352656,12 +352656,12 @@
             ]
           },
           {
-            "name": "CITROEN C5 X",
+            "name": "C5 X",
             "yearStart": 2021,
             "yearEnd": null,
             "generations": [
               {
-                "name": "CITROEN C5 X (2021)",
+                "name": "C5 X (2021)",
                 "yearStart": 2021,
                 "yearEnd": null,
                 "bodyType": null,
@@ -352805,12 +352805,12 @@
             ]
           },
           {
-            "name": "CITROEN C6",
+            "name": "C6",
             "yearStart": 2005,
             "yearEnd": 2012,
             "generations": [
               {
-                "name": "CITROEN C6 (2005)",
+                "name": "C6 (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -353012,12 +353012,12 @@
             ]
           },
           {
-            "name": "CITROEN C8",
+            "name": "C8",
             "yearStart": 2002,
             "yearEnd": 2014,
             "generations": [
               {
-                "name": "CITROEN C8 (2008)",
+                "name": "C8 (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -353409,7 +353409,7 @@
                 ]
               },
               {
-                "name": "CITROEN C8 (2002)",
+                "name": "C8 (2002)",
                 "yearStart": 2002,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -353876,12 +353876,12 @@
             ]
           },
           {
-            "name": "CITROEN CX",
+            "name": "CX",
             "yearStart": 1974,
             "yearEnd": 1989,
             "generations": [
               {
-                "name": "CITROEN CX (1985)",
+                "name": "CX (1985)",
                 "yearStart": 1985,
                 "yearEnd": 1989,
                 "bodyType": null,
@@ -354189,7 +354189,7 @@
                 ]
               },
               {
-                "name": "CITROEN CX (1982)",
+                "name": "CX (1982)",
                 "yearStart": 1982,
                 "yearEnd": 1985,
                 "bodyType": null,
@@ -354454,7 +354454,7 @@
                 ]
               },
               {
-                "name": "CITROEN CX (1974)",
+                "name": "CX (1974)",
                 "yearStart": 1974,
                 "yearEnd": 1982,
                 "bodyType": null,
@@ -354640,12 +354640,12 @@
             ]
           },
           {
-            "name": "CITROEN CX Break",
+            "name": "CX Break",
             "yearStart": 1976,
             "yearEnd": 1991,
             "generations": [
               {
-                "name": "CITROEN CX Break (1985)",
+                "name": "CX Break (1985)",
                 "yearStart": 1985,
                 "yearEnd": 1991,
                 "bodyType": null,
@@ -354960,7 +354960,7 @@
                 ]
               },
               {
-                "name": "CITROEN CX Break (1982)",
+                "name": "CX Break (1982)",
                 "yearStart": 1982,
                 "yearEnd": 1985,
                 "bodyType": null,
@@ -355187,7 +355187,7 @@
                 ]
               },
               {
-                "name": "CITROEN CX Break (1976)",
+                "name": "CX Break (1976)",
                 "yearStart": 1976,
                 "yearEnd": 1982,
                 "bodyType": null,
@@ -355364,12 +355364,12 @@
             ]
           },
           {
-            "name": "CITROEN DS",
+            "name": "DS",
             "yearStart": 1955,
             "yearEnd": 1976,
             "generations": [
               {
-                "name": "CITROEN DS (1974)",
+                "name": "DS (1974)",
                 "yearStart": 1974,
                 "yearEnd": 1976,
                 "bodyType": null,
@@ -355441,7 +355441,7 @@
                 ]
               },
               {
-                "name": "CITROEN DS (1973)",
+                "name": "DS (1973)",
                 "yearStart": 1973,
                 "yearEnd": 1975,
                 "bodyType": null,
@@ -355519,7 +355519,7 @@
                 ]
               },
               {
-                "name": "CITROEN DS (1968)",
+                "name": "DS (1968)",
                 "yearStart": 1968,
                 "yearEnd": 1971,
                 "bodyType": null,
@@ -355611,7 +355611,7 @@
                 ]
               },
               {
-                "name": "CITROEN DS (1968)",
+                "name": "DS (1968)",
                 "yearStart": 1968,
                 "yearEnd": 1975,
                 "bodyType": null,
@@ -355720,7 +355720,7 @@
                 ]
               },
               {
-                "name": "CITROEN DS (1958)",
+                "name": "DS (1958)",
                 "yearStart": 1958,
                 "yearEnd": 1973,
                 "bodyType": null,
@@ -355765,7 +355765,7 @@
                 ]
               },
               {
-                "name": "CITROEN DS (1955)",
+                "name": "DS (1955)",
                 "yearStart": 1955,
                 "yearEnd": 1975,
                 "bodyType": null,
@@ -355814,12 +355814,12 @@
             ]
           },
           {
-            "name": "CITROEN DS3",
+            "name": "DS3",
             "yearStart": 2009,
             "yearEnd": 2014,
             "generations": [
               {
-                "name": "CITROEN DS3 (2009)",
+                "name": "DS3 (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -356221,12 +356221,12 @@
             ]
           },
           {
-            "name": "CITROEN DS4",
+            "name": "DS4",
             "yearStart": 2010,
             "yearEnd": 2014,
             "generations": [
               {
-                "name": "CITROEN DS4 (2010)",
+                "name": "DS4 (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -356762,12 +356762,12 @@
             ]
           },
           {
-            "name": "CITROEN DS5",
+            "name": "DS5",
             "yearStart": 2011,
             "yearEnd": 2018,
             "generations": [
               {
-                "name": "CITROEN DS5 (2011)",
+                "name": "DS5 (2011)",
                 "yearStart": 2011,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -357114,12 +357114,12 @@
             ]
           },
           {
-            "name": "CITROEN Dyane",
+            "name": "Dyane",
             "yearStart": 1969,
             "yearEnd": 1983,
             "generations": [
               {
-                "name": "CITROEN Dyane (1969)",
+                "name": "Dyane (1969)",
                 "yearStart": 1969,
                 "yearEnd": 1983,
                 "bodyType": null,
@@ -357170,12 +357170,12 @@
             ]
           },
           {
-            "name": "CITROEN E-Mehari",
+            "name": "E-Mehari",
             "yearStart": 2016,
             "yearEnd": 2019,
             "generations": [
               {
-                "name": "CITROEN E-Mehari (2018)",
+                "name": "E-Mehari (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -357222,7 +357222,7 @@
                 ]
               },
               {
-                "name": "CITROEN E-Mehari (2016)",
+                "name": "E-Mehari (2016)",
                 "yearStart": 2016,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -357269,12 +357269,12 @@
             ]
           },
           {
-            "name": "CITROEN Evasion",
+            "name": "Evasion",
             "yearStart": 1994,
             "yearEnd": 2002,
             "generations": [
               {
-                "name": "CITROEN Evasion (1998)",
+                "name": "Evasion (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2002,
                 "bodyType": null,
@@ -357564,7 +357564,7 @@
                 ]
               },
               {
-                "name": "CITROEN Evasion (1994)",
+                "name": "Evasion (1994)",
                 "yearStart": 1994,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -357849,12 +357849,12 @@
             ]
           },
           {
-            "name": "CITROEN Grand C4 Picasso",
+            "name": "Grand C4 Picasso",
             "yearStart": 2006,
             "yearEnd": 2018,
             "generations": [
               {
-                "name": "CITROEN Grand C4 Picasso (2016)",
+                "name": "Grand C4 Picasso (2016)",
                 "yearStart": 2016,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -358238,7 +358238,7 @@
                 ]
               },
               {
-                "name": "CITROEN Grand C4 Picasso (2013)",
+                "name": "Grand C4 Picasso (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2016,
                 "bodyType": null,
@@ -358726,7 +358726,7 @@
                 ]
               },
               {
-                "name": "CITROEN Grand C4 Picasso (2006)",
+                "name": "Grand C4 Picasso (2006)",
                 "yearStart": 2006,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -358928,12 +358928,12 @@
             ]
           },
           {
-            "name": "CITROEN GSA",
+            "name": "GSA",
             "yearStart": 1979,
             "yearEnd": 1986,
             "generations": [
               {
-                "name": "CITROEN GSA (1979)",
+                "name": "GSA (1979)",
                 "yearStart": 1979,
                 "yearEnd": 1986,
                 "bodyType": null,
@@ -359027,12 +359027,12 @@
             ]
           },
           {
-            "name": "CITROEN LNA",
+            "name": "LNA",
             "yearStart": 1978,
             "yearEnd": 1984,
             "generations": [
               {
-                "name": "CITROEN LNA (1978)",
+                "name": "LNA (1978)",
                 "yearStart": 1978,
                 "yearEnd": 1984,
                 "bodyType": null,
@@ -359127,12 +359127,12 @@
             ]
           },
           {
-            "name": "CITROEN Nemo",
+            "name": "Nemo",
             "yearStart": 2008,
             "yearEnd": 2015,
             "generations": [
               {
-                "name": "CITROEN Nemo (2008)",
+                "name": "Nemo (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2015,
                 "bodyType": null,
@@ -359236,12 +359236,12 @@
             ]
           },
           {
-            "name": "CITROEN Saxo",
+            "name": "Saxo",
             "yearStart": 1996,
             "yearEnd": 2003,
             "generations": [
               {
-                "name": "CITROEN Saxo 3 doors (1998)",
+                "name": "Saxo 3 doors (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2003,
                 "bodyType": null,
@@ -359437,7 +359437,7 @@
                 ]
               },
               {
-                "name": "CITROEN Saxo 3 doors (1998)",
+                "name": "Saxo 3 doors (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2003,
                 "bodyType": null,
@@ -359586,7 +359586,7 @@
                 ]
               },
               {
-                "name": "CITROEN Saxo 3 doors (1996)",
+                "name": "Saxo 3 doors (1996)",
                 "yearStart": 1996,
                 "yearEnd": 1999,
                 "bodyType": null,
@@ -359872,7 +359872,7 @@
                 ]
               },
               {
-                "name": "CITROEN Saxo 5 doors (1998)",
+                "name": "Saxo 5 doors (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2002,
                 "bodyType": null,
@@ -360018,7 +360018,7 @@
                 ]
               },
               {
-                "name": "CITROEN Saxo 5 doors (1996)",
+                "name": "Saxo 5 doors (1996)",
                 "yearStart": 1996,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -360210,12 +360210,12 @@
             ]
           },
           {
-            "name": "CITROEN SM",
+            "name": "SM",
             "yearStart": 1970,
             "yearEnd": 1975,
             "generations": [
               {
-                "name": "CITROEN SM (1970)",
+                "name": "SM (1970)",
                 "yearStart": 1970,
                 "yearEnd": 1975,
                 "bodyType": null,
@@ -360358,7 +360358,7 @@
                 ]
               },
               {
-                "name": "CITROEN SM (1970)",
+                "name": "SM (1970)",
                 "yearStart": 1970,
                 "yearEnd": 1975,
                 "bodyType": null,
@@ -360397,12 +360397,12 @@
             ]
           },
           {
-            "name": "CITROEN Visa",
+            "name": "Visa",
             "yearStart": 1978,
             "yearEnd": 1988,
             "generations": [
               {
-                "name": "CITROEN Visa (1981)",
+                "name": "Visa (1981)",
                 "yearStart": 1981,
                 "yearEnd": 1988,
                 "bodyType": null,
@@ -360726,7 +360726,7 @@
                 ]
               },
               {
-                "name": "CITROEN Visa (1978)",
+                "name": "Visa (1978)",
                 "yearStart": 1978,
                 "yearEnd": 1981,
                 "bodyType": null,
@@ -360823,12 +360823,12 @@
             ]
           },
           {
-            "name": "CITROEN Visa Decouvrable",
+            "name": "Visa Decouvrable",
             "yearStart": 1984,
             "yearEnd": 1985,
             "generations": [
               {
-                "name": "CITROEN Visa Decouvrable (1984)",
+                "name": "Visa Decouvrable (1984)",
                 "yearStart": 1984,
                 "yearEnd": 1985,
                 "bodyType": null,
@@ -360882,12 +360882,12 @@
             ]
           },
           {
-            "name": "CITROEN Xantia",
+            "name": "Xantia",
             "yearStart": 1993,
             "yearEnd": 2001,
             "generations": [
               {
-                "name": "CITROEN Xantia (1998)",
+                "name": "Xantia (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2001,
                 "bodyType": null,
@@ -361419,7 +361419,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xantia (1993)",
+                "name": "Xantia (1993)",
                 "yearStart": 1993,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -361982,12 +361982,12 @@
             ]
           },
           {
-            "name": "CITROEN Xantia Break",
+            "name": "Xantia Break",
             "yearStart": 1995,
             "yearEnd": 2001,
             "generations": [
               {
-                "name": "CITROEN Xantia Break (1998)",
+                "name": "Xantia Break (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2001,
                 "bodyType": null,
@@ -362471,7 +362471,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xantia Break (1995)",
+                "name": "Xantia Break (1995)",
                 "yearStart": 1995,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -362801,12 +362801,12 @@
             ]
           },
           {
-            "name": "CITROEN XM",
+            "name": "XM",
             "yearStart": 1989,
             "yearEnd": 2000,
             "generations": [
               {
-                "name": "CITROEN XM (1997)",
+                "name": "XM (1997)",
                 "yearStart": 1997,
                 "yearEnd": 2000,
                 "bodyType": null,
@@ -363049,7 +363049,7 @@
                 ]
               },
               {
-                "name": "CITROEN XM (1994)",
+                "name": "XM (1994)",
                 "yearStart": 1994,
                 "yearEnd": 1997,
                 "bodyType": null,
@@ -363413,7 +363413,7 @@
                 ]
               },
               {
-                "name": "CITROEN XM (1989)",
+                "name": "XM (1989)",
                 "yearStart": 1989,
                 "yearEnd": 1994,
                 "bodyType": null,
@@ -363746,12 +363746,12 @@
             ]
           },
           {
-            "name": "CITROEN XM Break",
+            "name": "XM Break",
             "yearStart": 1992,
             "yearEnd": 2000,
             "generations": [
               {
-                "name": "CITROEN XM Break (1997)",
+                "name": "XM Break (1997)",
                 "yearStart": 1997,
                 "yearEnd": 2000,
                 "bodyType": null,
@@ -363988,7 +363988,7 @@
                 ]
               },
               {
-                "name": "CITROEN XM Break (1994)",
+                "name": "XM Break (1994)",
                 "yearStart": 1994,
                 "yearEnd": 1997,
                 "bodyType": null,
@@ -364259,7 +364259,7 @@
                 ]
               },
               {
-                "name": "CITROEN XM Break (1992)",
+                "name": "XM Break (1992)",
                 "yearStart": 1992,
                 "yearEnd": 1994,
                 "bodyType": null,
@@ -364500,12 +364500,12 @@
             ]
           },
           {
-            "name": "CITROEN Xsara",
+            "name": "Xsara",
             "yearStart": 1997,
             "yearEnd": 2004,
             "generations": [
               {
-                "name": "CITROEN Xsara (2000)",
+                "name": "Xsara (2000)",
                 "yearStart": 2000,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -364895,7 +364895,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xsara (1997)",
+                "name": "Xsara (1997)",
                 "yearStart": 1997,
                 "yearEnd": 2000,
                 "bodyType": null,
@@ -365283,7 +365283,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xsara Coupe (2000)",
+                "name": "Xsara Coupe (2000)",
                 "yearStart": 2000,
                 "yearEnd": 2003,
                 "bodyType": null,
@@ -365432,7 +365432,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xsara Coupe (1998)",
+                "name": "Xsara Coupe (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2000,
                 "bodyType": null,
@@ -365775,7 +365775,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xsara Coupe (1998)",
+                "name": "Xsara Coupe (1998)",
                 "yearStart": 1998,
                 "yearEnd": 2000,
                 "bodyType": null,
@@ -365973,12 +365973,12 @@
             ]
           },
           {
-            "name": "CITROEN Xsara Break",
+            "name": "Xsara Break",
             "yearStart": 2000,
             "yearEnd": 2005,
             "generations": [
               {
-                "name": "CITROEN Xsara Break (2000)",
+                "name": "Xsara Break (2000)",
                 "yearStart": 2000,
                 "yearEnd": 2005,
                 "bodyType": null,
@@ -366270,12 +366270,12 @@
             ]
           },
           {
-            "name": "CITROEN Xsara Picasso",
+            "name": "Xsara Picasso",
             "yearStart": 1999,
             "yearEnd": 2012,
             "generations": [
               {
-                "name": "CITROEN Xsara Picasso (2004)",
+                "name": "Xsara Picasso (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -366570,7 +366570,7 @@
                 ]
               },
               {
-                "name": "CITROEN Xsara Picasso (1999)",
+                "name": "Xsara Picasso (1999)",
                 "yearStart": 1999,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -366771,12 +366771,12 @@
             ]
           },
           {
-            "name": "CITROEN ZX",
+            "name": "ZX",
             "yearStart": 1991,
             "yearEnd": 1997,
             "generations": [
               {
-                "name": "CITROEN ZX 3 Doors (1996)",
+                "name": "ZX 3 Doors (1996)",
                 "yearStart": 1996,
                 "yearEnd": 1997,
                 "bodyType": null,
@@ -367111,7 +367111,7 @@
                 ]
               },
               {
-                "name": "CITROEN ZX 3 Doors (1994)",
+                "name": "ZX 3 Doors (1994)",
                 "yearStart": 1994,
                 "yearEnd": 1996,
                 "bodyType": null,
@@ -367299,7 +367299,7 @@
                 ]
               },
               {
-                "name": "CITROEN ZX 3 Doors (1992)",
+                "name": "ZX 3 Doors (1992)",
                 "yearStart": 1992,
                 "yearEnd": 1994,
                 "bodyType": null,
@@ -367586,7 +367586,7 @@
                 ]
               },
               {
-                "name": "CITROEN ZX 5 Doors (1996)",
+                "name": "ZX 5 Doors (1996)",
                 "yearStart": 1996,
                 "yearEnd": 1997,
                 "bodyType": null,
@@ -367921,7 +367921,7 @@
                 ]
               },
               {
-                "name": "CITROEN ZX 5 Doors (1994)",
+                "name": "ZX 5 Doors (1994)",
                 "yearStart": 1994,
                 "yearEnd": 1996,
                 "bodyType": null,
@@ -368101,7 +368101,7 @@
                 ]
               },
               {
-                "name": "CITROEN ZX 5 Doors (1991)",
+                "name": "ZX 5 Doors (1991)",
                 "yearStart": 1991,
                 "yearEnd": 1994,
                 "bodyType": null,
@@ -368441,12 +368441,12 @@
             ]
           },
           {
-            "name": "CITROEN ZX Break",
+            "name": "ZX Break",
             "yearStart": 1994,
             "yearEnd": 1998,
             "generations": [
               {
-                "name": "CITROEN ZX Break (1996)",
+                "name": "ZX Break (1996)",
                 "yearStart": 1996,
                 "yearEnd": 1998,
                 "bodyType": null,
@@ -368669,7 +368669,7 @@
                 ]
               },
               {
-                "name": "CITROEN ZX Break (1994)",
+                "name": "ZX Break (1994)",
                 "yearStart": 1994,
                 "yearEnd": 1996,
                 "bodyType": null,
@@ -1235235,12 +1235235,12 @@
         "name": "Škoda",
         "models": [
           {
-            "name": "SKODA 100 series",
+            "name": "100 series",
             "yearStart": 1969,
             "yearEnd": 1982,
             "generations": [
               {
-                "name": "SKODA 100 series (1970)",
+                "name": "100 series (1970)",
                 "yearStart": 1970,
                 "yearEnd": 1982,
                 "bodyType": null,
@@ -1235291,7 +1235291,7 @@
                 ]
               },
               {
-                "name": "SKODA 100 series (1969)",
+                "name": "100 series (1969)",
                 "yearStart": 1969,
                 "yearEnd": 1977,
                 "bodyType": null,
@@ -1235433,12 +1235433,12 @@
             ]
           },
           {
-            "name": "SKODA Citigo",
+            "name": "Citigo",
             "yearStart": 2011,
             "yearEnd": 2020,
             "generations": [
               {
-                "name": "SKODA Citigo (2019)",
+                "name": "Citigo (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2020,
                 "bodyType": null,
@@ -1235487,7 +1235487,7 @@
                 ]
               },
               {
-                "name": "SKODA Citigo (2017)",
+                "name": "Citigo (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1235735,7 +1235735,7 @@
                 ]
               },
               {
-                "name": "SKODA Citigo (2017)",
+                "name": "Citigo (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2020,
                 "bodyType": null,
@@ -1235980,7 +1235980,7 @@
                 ]
               },
               {
-                "name": "SKODA Citigo (2012)",
+                "name": "Citigo (2012)",
                 "yearStart": 2012,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1236276,7 +1236276,7 @@
                 ]
               },
               {
-                "name": "SKODA Citigo (2011)",
+                "name": "Citigo (2011)",
                 "yearStart": 2011,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1236574,12 +1236574,12 @@
             ]
           },
           {
-            "name": "SKODA Elroq",
+            "name": "Elroq",
             "yearStart": 2024,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Elroq (2024)",
+                "name": "Elroq (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1236733,12 +1236733,12 @@
             ]
           },
           {
-            "name": "SKODA Elroq RS",
+            "name": "Elroq RS",
             "yearStart": 2025,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Elroq RS (2025)",
+                "name": "Elroq RS (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1236794,12 +1236794,12 @@
             ]
           },
           {
-            "name": "SKODA Enyaq",
+            "name": "Enyaq",
             "yearStart": 2020,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Enyaq Coupe (2025)",
+                "name": "Enyaq Coupe (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1236942,7 +1236942,7 @@
                 ]
               },
               {
-                "name": "SKODA Enyaq Coupe (2022)",
+                "name": "Enyaq Coupe (2022)",
                 "yearStart": 2022,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237067,7 +1237067,7 @@
                 ]
               },
               {
-                "name": "SKODA Enyaq Coupe (2022)",
+                "name": "Enyaq Coupe (2022)",
                 "yearStart": 2022,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237114,7 +1237114,7 @@
                 ]
               },
               {
-                "name": "SKODA Enyaq (2025)",
+                "name": "Enyaq (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237257,7 +1237257,7 @@
                 ]
               },
               {
-                "name": "SKODA Enyaq (2020)",
+                "name": "Enyaq (2020)",
                 "yearStart": 2020,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237446,12 +1237446,12 @@
             ]
           },
           {
-            "name": "SKODA Enyaq Coupe RS",
+            "name": "Enyaq Coupe RS",
             "yearStart": 2025,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Enyaq Coupe RS (2025)",
+                "name": "Enyaq Coupe RS (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237506,12 +1237506,12 @@
             ]
           },
           {
-            "name": "SKODA Enyaq RS",
+            "name": "Enyaq RS",
             "yearStart": 2025,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Enyaq RS (2025)",
+                "name": "Enyaq RS (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237567,12 +1237567,12 @@
             ]
           },
           {
-            "name": "SKODA Epiq",
+            "name": "Epiq",
             "yearStart": 2026,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Epiq (2026)",
+                "name": "Epiq (2026)",
                 "yearStart": 2026,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237725,12 +1237725,12 @@
             ]
           },
           {
-            "name": "SKODA Fabia",
+            "name": "Fabia",
             "yearStart": 2000,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Fabia (2021)",
+                "name": "Fabia (2021)",
                 "yearStart": 2021,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1237995,7 +1237995,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia (2018)",
+                "name": "Fabia (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -1238243,7 +1238243,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia (2014)",
+                "name": "Fabia (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -1238635,7 +1238635,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia (2007)",
+                "name": "Fabia (2007)",
                 "yearStart": 2007,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -1239267,7 +1239267,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia (2000)",
+                "name": "Fabia (2000)",
                 "yearStart": 2000,
                 "yearEnd": 2007,
                 "bodyType": null,
@@ -1239786,7 +1239786,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia Sedan (2001)",
+                "name": "Fabia Sedan (2001)",
                 "yearStart": 2001,
                 "yearEnd": 2006,
                 "bodyType": null,
@@ -1240124,12 +1240124,12 @@
             ]
           },
           {
-            "name": "SKODA Fabia Combi",
+            "name": "Fabia Combi",
             "yearStart": 2000,
             "yearEnd": 2021,
             "generations": [
               {
-                "name": "SKODA Fabia Combi (2018)",
+                "name": "Fabia Combi (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -1240325,7 +1240325,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia Combi (2014)",
+                "name": "Fabia Combi (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2018,
                 "bodyType": null,
@@ -1240717,7 +1240717,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia Combi (2008)",
+                "name": "Fabia Combi (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -1241349,7 +1241349,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia Combi (2000)",
+                "name": "Fabia Combi (2000)",
                 "yearStart": 2000,
                 "yearEnd": 2007,
                 "bodyType": null,
@@ -1241790,12 +1241790,12 @@
             ]
           },
           {
-            "name": "SKODA Fabia Combi RS",
+            "name": "Fabia Combi RS",
             "yearStart": 2010,
             "yearEnd": 2014,
             "generations": [
               {
-                "name": "SKODA Fabia Combi RS (2010)",
+                "name": "Fabia Combi RS (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -1241852,12 +1241852,12 @@
             ]
           },
           {
-            "name": "SKODA Fabia RS",
+            "name": "Fabia RS",
             "yearStart": 2003,
             "yearEnd": 2014,
             "generations": [
               {
-                "name": "SKODA Fabia RS (2010)",
+                "name": "Fabia RS (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2014,
                 "bodyType": null,
@@ -1241912,7 +1241912,7 @@
                 ]
               },
               {
-                "name": "SKODA Fabia RS (2003)",
+                "name": "Fabia RS (2003)",
                 "yearStart": 2003,
                 "yearEnd": 2007,
                 "bodyType": null,
@@ -1241968,12 +1241968,12 @@
             ]
           },
           {
-            "name": "SKODA Favorit",
+            "name": "Favorit",
             "yearStart": 1989,
             "yearEnd": 1995,
             "generations": [
               {
-                "name": "SKODA Favorit (1989)",
+                "name": "Favorit (1989)",
                 "yearStart": 1989,
                 "yearEnd": 1995,
                 "bodyType": null,
@@ -1242119,7 +1242119,7 @@
                 ]
               },
               {
-                "name": "SKODA Favorit Estate (1991)",
+                "name": "Favorit Estate (1991)",
                 "yearStart": 1991,
                 "yearEnd": 1994,
                 "bodyType": null,
@@ -1242175,12 +1242175,12 @@
             ]
           },
           {
-            "name": "SKODA Felicia",
+            "name": "Felicia",
             "yearStart": 1995,
             "yearEnd": 2001,
             "generations": [
               {
-                "name": "SKODA Felicia (1995)",
+                "name": "Felicia (1995)",
                 "yearStart": 1995,
                 "yearEnd": 2001,
                 "bodyType": null,
@@ -1242372,12 +1242372,12 @@
             ]
           },
           {
-            "name": "SKODA Felicia Combi",
+            "name": "Felicia Combi",
             "yearStart": 1995,
             "yearEnd": 2001,
             "generations": [
               {
-                "name": "SKODA Felicia Combi (1995)",
+                "name": "Felicia Combi (1995)",
                 "yearStart": 1995,
                 "yearEnd": 2001,
                 "bodyType": null,
@@ -1242569,12 +1242569,12 @@
             ]
           },
           {
-            "name": "SKODA Kamiq",
+            "name": "Kamiq",
             "yearStart": 2018,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Kamiq (2023)",
+                "name": "Kamiq (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1242698,7 +1242698,7 @@
                 ]
               },
               {
-                "name": "SKODA Kamiq (2019)",
+                "name": "Kamiq (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -1242971,7 +1242971,7 @@
                 ]
               },
               {
-                "name": "SKODA Kamiq (2018)",
+                "name": "Kamiq (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -1243018,12 +1243018,12 @@
             ]
           },
           {
-            "name": "SKODA Karoq",
+            "name": "Karoq",
             "yearStart": 2017,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Karoq (2021)",
+                "name": "Karoq (2021)",
                 "yearStart": 2021,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1243326,7 +1243326,7 @@
                 ]
               },
               {
-                "name": "SKODA Karoq (2017)",
+                "name": "Karoq (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -1243890,12 +1243890,12 @@
             ]
           },
           {
-            "name": "SKODA Kodiaq",
+            "name": "Kodiaq",
             "yearStart": 2016,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Kodiaq (2023)",
+                "name": "Kodiaq (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1244328,7 +1244328,7 @@
                 ]
               },
               {
-                "name": "SKODA Kodiaq (2021)",
+                "name": "Kodiaq (2021)",
                 "yearStart": 2021,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -1244568,7 +1244568,7 @@
                 ]
               },
               {
-                "name": "SKODA Kodiaq (2018)",
+                "name": "Kodiaq (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2024,
                 "bodyType": null,
@@ -1244624,7 +1244624,7 @@
                 ]
               },
               {
-                "name": "SKODA Kodiaq (2016)",
+                "name": "Kodiaq (2016)",
                 "yearStart": 2016,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -1245197,12 +1245197,12 @@
             ]
           },
           {
-            "name": "SKODA Kodiaq RS",
+            "name": "Kodiaq RS",
             "yearStart": 2018,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Kodiaq RS (2025)",
+                "name": "Kodiaq RS (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1245256,7 +1245256,7 @@
                 ]
               },
               {
-                "name": "SKODA Kodiaq RS (2018)",
+                "name": "Kodiaq RS (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -1245315,12 +1245315,12 @@
             ]
           },
           {
-            "name": "SKODA Kushaq",
+            "name": "Kushaq",
             "yearStart": 2021,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Kushaq (2026)",
+                "name": "Kushaq (2026)",
                 "yearStart": 2026,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1245424,7 +1245424,7 @@
                 ]
               },
               {
-                "name": "SKODA Kushaq (2021)",
+                "name": "Kushaq (2021)",
                 "yearStart": 2021,
                 "yearEnd": 2026,
                 "bodyType": null,
@@ -1245533,12 +1245533,12 @@
             ]
           },
           {
-            "name": "SKODA Kylaq",
+            "name": "Kylaq",
             "yearStart": 2024,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Kylaq (2024)",
+                "name": "Kylaq (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1245590,12 +1245590,12 @@
             ]
           },
           {
-            "name": "SKODA Octavia",
+            "name": "Octavia",
             "yearStart": 1997,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Octavia (2024)",
+                "name": "Octavia (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1245765,7 +1245765,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia (2019)",
+                "name": "Octavia (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2024,
                 "bodyType": null,
@@ -1246339,7 +1246339,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia (2017)",
+                "name": "Octavia (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1246723,7 +1246723,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia (2013)",
+                "name": "Octavia (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1247593,7 +1247593,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia (2008)",
+                "name": "Octavia (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2012,
                 "bodyType": null,
@@ -1248336,7 +1248336,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia (2004)",
+                "name": "Octavia (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -1248679,7 +1248679,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia (1997)",
+                "name": "Octavia (1997)",
                 "yearStart": 1997,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -1249018,12 +1249018,12 @@
             ]
           },
           {
-            "name": "SKODA Octavia Combi",
+            "name": "Octavia Combi",
             "yearStart": 1997,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Octavia Combi (2024)",
+                "name": "Octavia Combi (2024)",
                 "yearStart": 2024,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1249193,7 +1249193,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi (2019)",
+                "name": "Octavia Combi (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2024,
                 "bodyType": null,
@@ -1249755,7 +1249755,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi (2017)",
+                "name": "Octavia Combi (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1250091,7 +1250091,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi (2013)",
+                "name": "Octavia Combi (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1250483,7 +1250483,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi (2008)",
+                "name": "Octavia Combi (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -1251051,7 +1251051,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi (2004)",
+                "name": "Octavia Combi (2004)",
                 "yearStart": 2004,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -1251341,7 +1251341,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi (1997)",
+                "name": "Octavia Combi (1997)",
                 "yearStart": 1997,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -1251734,12 +1251734,12 @@
             ]
           },
           {
-            "name": "SKODA Octavia Combi 4x4",
+            "name": "Octavia Combi 4x4",
             "yearStart": 2009,
             "yearEnd": 2020,
             "generations": [
               {
-                "name": "SKODA Octavia Combi 4x4 (2017)",
+                "name": "Octavia Combi 4x4 (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2020,
                 "bodyType": null,
@@ -1251793,7 +1251793,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi 4x4 (2013)",
+                "name": "Octavia Combi 4x4 (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1252227,7 +1252227,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi 4x4 (2009)",
+                "name": "Octavia Combi 4x4 (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -1252374,12 +1252374,12 @@
             ]
           },
           {
-            "name": "SKODA Octavia Combi RS",
+            "name": "Octavia Combi RS",
             "yearStart": 2002,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Octavia Combi RS (2025)",
+                "name": "Octavia Combi RS (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1252433,7 +1252433,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi RS (2019)",
+                "name": "Octavia Combi RS (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2025,
                 "bodyType": null,
@@ -1252573,7 +1252573,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi RS (2017)",
+                "name": "Octavia Combi RS (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1252821,7 +1252821,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi RS (2014)",
+                "name": "Octavia Combi RS (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1253111,7 +1253111,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi RS (2005)",
+                "name": "Octavia Combi RS (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -1253311,7 +1253311,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Combi RS (2002)",
+                "name": "Octavia Combi RS (2002)",
                 "yearStart": 2002,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -1253419,12 +1253419,12 @@
             ]
           },
           {
-            "name": "SKODA Octavia RS",
+            "name": "Octavia RS",
             "yearStart": 2001,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Octavia RS (2025)",
+                "name": "Octavia RS (2025)",
                 "yearStart": 2025,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1253478,7 +1253478,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia RS (2019)",
+                "name": "Octavia RS (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2025,
                 "bodyType": null,
@@ -1253654,7 +1253654,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia RS (2016)",
+                "name": "Octavia RS (2016)",
                 "yearStart": 2016,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1253896,7 +1253896,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia RS (2014)",
+                "name": "Octavia RS (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2016,
                 "bodyType": null,
@@ -1254192,7 +1254192,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia RS (2005)",
+                "name": "Octavia RS (2005)",
                 "yearStart": 2005,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -1254392,7 +1254392,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia RS (2001)",
+                "name": "Octavia RS (2001)",
                 "yearStart": 2001,
                 "yearEnd": 2004,
                 "bodyType": null,
@@ -1254446,12 +1254446,12 @@
             ]
           },
           {
-            "name": "SKODA Octavia Scout",
+            "name": "Octavia Scout",
             "yearStart": 2006,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Octavia Scout (2020)",
+                "name": "Octavia Scout (2020)",
                 "yearStart": 2020,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1254652,7 +1254652,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Scout (2017)",
+                "name": "Octavia Scout (2017)",
                 "yearStart": 2017,
                 "yearEnd": 2020,
                 "bodyType": null,
@@ -1254848,7 +1254848,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Scout (2014)",
+                "name": "Octavia Scout (2014)",
                 "yearStart": 2014,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1255048,7 +1255048,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Scout (2009)",
+                "name": "Octavia Scout (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -1255197,7 +1255197,7 @@
                 ]
               },
               {
-                "name": "SKODA Octavia Scout (2006)",
+                "name": "Octavia Scout (2006)",
                 "yearStart": 2006,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -1255303,12 +1255303,12 @@
             ]
           },
           {
-            "name": "SKODA Peaq",
+            "name": "Peaq",
             "yearStart": 2026,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Peaq (2026)",
+                "name": "Peaq (2026)",
                 "yearStart": 2026,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1255410,12 +1255410,12 @@
             ]
           },
           {
-            "name": "SKODA Rapid",
+            "name": "Rapid",
             "yearStart": 2011,
             "yearEnd": 2021,
             "generations": [
               {
-                "name": "SKODA Rapid (2012)",
+                "name": "Rapid (2012)",
                 "yearStart": 2012,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1255936,7 +1255936,7 @@
                 ]
               },
               {
-                "name": "SKODA Rapid (2011)",
+                "name": "Rapid (2011)",
                 "yearStart": 2011,
                 "yearEnd": 2021,
                 "bodyType": null,
@@ -1256069,12 +1256069,12 @@
             ]
           },
           {
-            "name": "SKODA Rapid Spaceback",
+            "name": "Rapid Spaceback",
             "yearStart": 2013,
             "yearEnd": 2019,
             "generations": [
               {
-                "name": "SKODA Rapid Spaceback (2013)",
+                "name": "Rapid Spaceback (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1256420,12 +1256420,12 @@
             ]
           },
           {
-            "name": "SKODA Roomster",
+            "name": "Roomster",
             "yearStart": 2006,
             "yearEnd": 2015,
             "generations": [
               {
-                "name": "SKODA Roomster (2010)",
+                "name": "Roomster (2010)",
                 "yearStart": 2010,
                 "yearEnd": 2015,
                 "bodyType": null,
@@ -1256748,7 +1256748,7 @@
                 ]
               },
               {
-                "name": "SKODA Roomster (2006)",
+                "name": "Roomster (2006)",
                 "yearStart": 2006,
                 "yearEnd": 2010,
                 "bodyType": null,
@@ -1257333,12 +1257333,12 @@
             ]
           },
           {
-            "name": "SKODA Scala",
+            "name": "Scala",
             "yearStart": 2018,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Scala (2023)",
+                "name": "Scala (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1257462,7 +1257462,7 @@
                 ]
               },
               {
-                "name": "SKODA Scala (2018)",
+                "name": "Scala (2018)",
                 "yearStart": 2018,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -1257807,12 +1257807,12 @@
             ]
           },
           {
-            "name": "SKODA Slavia",
+            "name": "Slavia",
             "yearStart": 2021,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Slavia (2026)",
+                "name": "Slavia (2026)",
                 "yearStart": 2026,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1257876,7 +1257876,7 @@
                 ]
               },
               {
-                "name": "SKODA Slavia (2021)",
+                "name": "Slavia (2021)",
                 "yearStart": 2021,
                 "yearEnd": 2026,
                 "bodyType": null,
@@ -1257994,12 +1257994,12 @@
             ]
           },
           {
-            "name": "SKODA Superb",
+            "name": "Superb",
             "yearStart": 2002,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Superb (2023)",
+                "name": "Superb (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1258302,7 +1258302,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb (2019)",
+                "name": "Superb (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -1258795,7 +1258795,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb (2015)",
+                "name": "Superb (2015)",
                 "yearStart": 2015,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1259510,7 +1259510,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb (2013)",
+                "name": "Superb (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2015,
                 "bodyType": null,
@@ -1260190,7 +1260190,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb (2008)",
+                "name": "Superb (2008)",
                 "yearStart": 2008,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -1260869,7 +1260869,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb (2006)",
+                "name": "Superb (2006)",
                 "yearStart": 2006,
                 "yearEnd": 2008,
                 "bodyType": null,
@@ -1261309,7 +1261309,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb (2002)",
+                "name": "Superb (2002)",
                 "yearStart": 2002,
                 "yearEnd": 2006,
                 "bodyType": null,
@@ -1261991,12 +1261991,12 @@
             ]
           },
           {
-            "name": "SKODA Superb Combi / Scout",
+            "name": "Superb Combi / Scout",
             "yearStart": 2009,
             "yearEnd": null,
             "generations": [
               {
-                "name": "SKODA Superb Combi / Scout (2023)",
+                "name": "Superb Combi / Scout (2023)",
                 "yearStart": 2023,
                 "yearEnd": null,
                 "bodyType": null,
@@ -1262305,7 +1262305,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb Combi / Scout (2019)",
+                "name": "Superb Combi / Scout (2019)",
                 "yearStart": 2019,
                 "yearEnd": 2023,
                 "bodyType": null,
@@ -1262455,7 +1262455,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb Combi / Scout (2015)",
+                "name": "Superb Combi / Scout (2015)",
                 "yearStart": 2015,
                 "yearEnd": 2019,
                 "bodyType": null,
@@ -1263231,7 +1263231,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb Combi / Scout (2013)",
+                "name": "Superb Combi / Scout (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2015,
                 "bodyType": null,
@@ -1263925,7 +1263925,7 @@
                 ]
               },
               {
-                "name": "SKODA Superb Combi / Scout (2009)",
+                "name": "Superb Combi / Scout (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2013,
                 "bodyType": null,
@@ -1264655,12 +1264655,12 @@
             ]
           },
           {
-            "name": "SKODA Yeti",
+            "name": "Yeti",
             "yearStart": 2009,
             "yearEnd": 2017,
             "generations": [
               {
-                "name": "SKODA Yeti (2013)",
+                "name": "Yeti (2013)",
                 "yearStart": 2013,
                 "yearEnd": 2017,
                 "bodyType": null,
@@ -1265809,7 +1265809,7 @@
                 ]
               },
               {
-                "name": "SKODA Yeti (2009)",
+                "name": "Yeti (2009)",
                 "yearStart": 2009,
                 "yearEnd": 2013,
                 "bodyType": null,
